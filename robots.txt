@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://asholihin1705.github.io/portofolio-persona-branding/sitemap.xml
