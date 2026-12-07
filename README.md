@@ -18,8 +18,10 @@ cd dist && python3 -m http.server 8000   # buka http://localhost:8000
 ```
 
 ## Deploy
-Setiap push ke branch `main` otomatis dibangun dan dipublikasikan ke GitHub Pages lewat `.github/workflows/deploy.yml`.
-Satu kali di awal: buka **Settings › Pages** lalu pilih **Source: GitHub Actions**.
+Setiap push ke branch `main` otomatis dibangun lalu hasilnya (`dist/`) dipublikasikan ke branch `gh-pages` lewat `.github/workflows/deploy.yml`. GitHub Pages menayangkan branch `gh-pages`. Jangan mengedit branch `gh-pages` secara manual.
+
+## Membuat ulang CV
+`node tools/make-cv.mjs` lalu cetak `tools/out/cv-id.html` dan `cv-en.html` ke PDF (Chrome: Print › Save as PDF, atau headless `--print-to-pdf`) ke `static/files/`.
 
 ## Struktur
 ```
