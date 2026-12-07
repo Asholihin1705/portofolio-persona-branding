@@ -1,0 +1,707 @@
+[
+  {
+    "cat": "she",
+    "date": "2026-12-07",
+    "read": 4,
+    "slug": {
+      "id": "keselamatan-dan-produktivitas",
+      "en": "safety-and-productivity"
+    },
+    "id": {
+      "cat": "SHE / K3",
+      "title": "Keselamatan dan produktivitas: dua target dalam satu shift",
+      "excerpt": "Di site tambang, keselamatan sering dianggap rem bagi produksi. Pengalaman di lapangan menunjukkan sebaliknya: shift yang aman hampir selalu shift yang produktif.",
+      "body": [
+        [
+          "p",
+          "Di banyak site tambang, keselamatan dan produktivitas masih dibicarakan seolah-olah saling tarik-menarik. Target ritase mendorong unit bergerak lebih cepat, sementara aturan K3 meminta kita berhenti, memeriksa, dan menunggu. Pengalaman saya di lapangan, dari kabin operator sampai mengawasi armada, menunjukkan hal yang berbeda: shift yang aman hampir selalu menjadi shift yang produktif."
+        ],
+        [
+          "h",
+          "Insiden adalah downtime yang paling mahal"
+        ],
+        [
+          "p",
+          "Satu insiden kecil, misalnya unit bersenggolan di area loading, bisa menghentikan satu fleet selama berjam-jam: investigasi, pengamanan area, perbaikan unit, dan pergantian operator. Jam yang hilang itu jauh lebih besar daripada beberapa menit yang dipakai untuk briefing atau inspeksi pra-operasi. Karena itu, kerja aman sebaiknya dihitung sebagai bagian dari rencana produksi, bukan biaya tambahan."
+        ],
+        [
+          "h",
+          "Lima menit briefing yang benar-benar didengar"
+        ],
+        [
+          "p",
+          "Briefing pra-shift adalah titik pertemuan antara target produksi dan K3. Agar tidak sekadar formalitas, briefing perlu singkat dan spesifik:"
+        ],
+        [
+          "ul",
+          [
+            "Target shift ini dalam angka yang jelas: tonase atau ritase, fleet, dan front kerja.",
+            "Kondisi medan dan cuaca hari ini: jalan licin, debu, area yang sedang diperbaiki.",
+            "Satu pengingat SOP yang paling relevan dengan risiko hari itu, bukan seluruh daftar.",
+            "Kesempatan bagi operator untuk menyampaikan kondisi unit atau kondisi dirinya."
+          ]
+        ],
+        [
+          "h",
+          "Inspeksi pra-operasi menjaga ketersediaan alat"
+        ],
+        [
+          "p",
+          "Pemeriksaan harian (P2H) bukan hanya kewajiban administrasi. Kebocoran kecil, ban yang mulai aus, atau rem yang terasa berbeda adalah tanda awal kerusakan. Melaporkannya sejak dini membuat perbaikan bisa dijadwalkan, bukan terjadi tiba-tiba di tengah jalan angkut. Hasilnya, ketersediaan alat lebih terjaga dan biaya perbaikan lebih rendah."
+        ],
+        [
+          "h",
+          "Pengawas sebagai penghubung"
+        ],
+        [
+          "p",
+          "Peran pengawas produksi adalah menjembatani dua bahasa: bahasa target dari perencanaan dan bahasa risiko dari lapangan. Ketika operator melihat bahwa pengawas sama seriusnya menegakkan SOP dan mengejar target, budaya keselamatan tumbuh dengan sendirinya. Target zero accident dan target produksi pun berjalan di jalur yang sama."
+        ]
+      ]
+    },
+    "en": {
+      "cat": "SHE / OHS",
+      "title": "Safety and productivity: two targets in one shift",
+      "excerpt": "On a mine site, safety is often seen as a brake on production. Field experience says the opposite: a safe shift is almost always a productive one.",
+      "body": [
+        [
+          "p",
+          "On many mine sites, safety and productivity are still discussed as if they pull against each other. Trip targets push units to move faster, while OHS rules ask us to stop, check, and wait. My experience in the field, from the operator's cab to supervising a fleet, points the other way: a safe shift is almost always a productive one."
+        ],
+        [
+          "h",
+          "Incidents are the most expensive downtime"
+        ],
+        [
+          "p",
+          "One small incident, such as two units touching at the loading area, can stop a whole fleet for hours: investigation, securing the area, repairing the unit, and replacing the operator. Those lost hours far exceed the few minutes spent on a briefing or a pre-start inspection. Safe work belongs in the production plan, not in the list of extra costs."
+        ],
+        [
+          "h",
+          "Five-minute briefings that crews actually hear"
+        ],
+        [
+          "p",
+          "The pre-shift briefing is where production targets and OHS meet. To be more than a formality, it should be short and specific:"
+        ],
+        [
+          "ul",
+          [
+            "This shift's target in clear numbers: tonnage or trips, fleet, and work front.",
+            "Today's ground and weather conditions: slippery roads, dust, areas under repair.",
+            "One SOP reminder most relevant to today's risk, not the whole list.",
+            "A chance for operators to report the condition of their unit or of themselves."
+          ]
+        ],
+        [
+          "h",
+          "Pre-start inspections protect availability"
+        ],
+        [
+          "p",
+          "The daily pre-start check is more than paperwork. A small leak, a tyre starting to wear, or brakes that feel different are early signs of failure. Reporting them early means repairs can be planned instead of happening mid-haul. The result is better equipment availability and lower repair costs."
+        ],
+        [
+          "h",
+          "The supervisor as the bridge"
+        ],
+        [
+          "p",
+          "A production supervisor translates between two languages: the language of targets from planning and the language of risk from the field. When operators see their supervisor enforce SOPs as seriously as they chase targets, a safety culture grows on its own, and zero accident and production targets run on the same track."
+        ]
+      ]
+    }
+  },
+  {
+    "cat": "mining",
+    "date": "2026-12-07",
+    "read": 5,
+    "slug": {
+      "id": "membaca-ketersediaan-alat",
+      "en": "reading-equipment-availability"
+    },
+    "id": {
+      "cat": "Pertambangan",
+      "title": "Membaca ketersediaan alat: PA, MA, UA, dan EU",
+      "excerpt": "Empat angka ini sering muncul di laporan harian, tetapi jarang dibaca bersama. Padahal, kombinasinya menunjukkan di mana jam produksi sebenarnya hilang.",
+      "body": [
+        [
+          "p",
+          "Laporan harian alat berat hampir selalu memuat angka ketersediaan. Masalahnya, angka-angka ini sering dibaca satu per satu. Padahal, jika dibaca bersama, keempatnya bisa menunjukkan di mana jam produksi sebenarnya hilang: di bengkel, di antrean, atau di perencanaan."
+        ],
+        [
+          "h",
+          "Tiga jenis jam"
+        ],
+        [
+          "p",
+          "Semua indikator dihitung dari tiga kelompok jam dalam satu periode:"
+        ],
+        [
+          "ul",
+          [
+            "W (working hours): jam unit benar-benar bekerja.",
+            "R (repair hours): jam unit tidak bisa dipakai karena perbaikan atau perawatan.",
+            "S (standby hours): jam unit siap pakai tetapi tidak bekerja, misalnya menunggu alat muat, hujan, atau istirahat."
+          ]
+        ],
+        [
+          "h",
+          "Empat indikator"
+        ],
+        [
+          "f",
+          "MA (Mechanical Availability) = W / (W + R)"
+        ],
+        [
+          "f",
+          "PA (Physical Availability) = (W + S) / (W + R + S)"
+        ],
+        [
+          "f",
+          "UA (Use of Availability) = W / (W + S)"
+        ],
+        [
+          "f",
+          "EU (Effective Utilization) = W / (W + R + S)"
+        ],
+        [
+          "p",
+          "MA dan PA terutama menggambarkan kondisi alat dan kinerja perawatan. UA dan EU menggambarkan seberapa baik alat yang siap itu benar-benar dipakai oleh operasi."
+        ],
+        [
+          "h",
+          "Cara membacanya bersama"
+        ],
+        [
+          "ul",
+          [
+            "PA tinggi tetapi UA rendah: alat sehat, tetapi banyak menunggu. Cari penyebabnya di operasi: kekurangan operator, antrean di loading, atau jalan angkut yang tidak siap.",
+            "PA rendah: jam perbaikan besar. Periksa apakah kerusakan bisa dicegah lewat inspeksi pra-operasi dan pelaporan dini.",
+            "EU rendah padahal PA dan UA wajar: periksa pencatatan jam, karena sering ada jam yang tidak tercatat dengan benar."
+          ]
+        ],
+        [
+          "h",
+          "Mulai dari data yang rapi"
+        ],
+        [
+          "p",
+          "Semua analisis ini hanya sebaik data jamnya. Pencatatan yang konsisten per unit dan per shift, misalnya lewat formulir digital sederhana di Google Sheets, membuat tren terlihat jelas dan diskusi antara tim produksi dan tim perawatan berangkat dari angka yang sama."
+        ]
+      ]
+    },
+    "en": {
+      "cat": "Mining",
+      "title": "Reading equipment availability: PA, MA, UA and EU",
+      "excerpt": "These four numbers appear in daily reports but are rarely read together. Combined, they show where production hours are really lost.",
+      "body": [
+        [
+          "p",
+          "Daily heavy equipment reports almost always include availability figures. The trouble is that they are often read one at a time. Read together, the four indicators show where production hours are really lost: in the workshop, in the queue, or in planning."
+        ],
+        [
+          "h",
+          "Three kinds of hours"
+        ],
+        [
+          "p",
+          "All indicators are calculated from three groups of hours in a period:"
+        ],
+        [
+          "ul",
+          [
+            "W (working hours): hours the unit actually works.",
+            "R (repair hours): hours the unit cannot be used because of repair or maintenance.",
+            "S (standby hours): hours the unit is ready but not working, for example waiting for a loader, rain, or breaks."
+          ]
+        ],
+        [
+          "h",
+          "Four indicators"
+        ],
+        [
+          "f",
+          "MA (Mechanical Availability) = W / (W + R)"
+        ],
+        [
+          "f",
+          "PA (Physical Availability) = (W + S) / (W + R + S)"
+        ],
+        [
+          "f",
+          "UA (Use of Availability) = W / (W + S)"
+        ],
+        [
+          "f",
+          "EU (Effective Utilization) = W / (W + R + S)"
+        ],
+        [
+          "p",
+          "MA and PA mainly describe equipment condition and maintenance performance. UA and EU describe how well operations actually use the equipment that is ready."
+        ],
+        [
+          "h",
+          "Reading them together"
+        ],
+        [
+          "ul",
+          [
+            "High PA but low UA: healthy equipment that waits a lot. Look at operations: operator shortages, loading queues, or haul roads that are not ready.",
+            "Low PA: large repair hours. Check whether failures could be prevented through pre-start inspections and early reporting.",
+            "Low EU while PA and UA look normal: check the hour records, since hours are often logged incorrectly."
+          ]
+        ],
+        [
+          "h",
+          "Start with clean data"
+        ],
+        [
+          "p",
+          "This analysis is only as good as the hour records. Consistent logging per unit and per shift, for example with a simple digital form in Google Sheets, makes trends visible and lets production and maintenance teams start from the same numbers."
+        ]
+      ]
+    }
+  },
+  {
+    "cat": "mining",
+    "date": "2026-12-07",
+    "read": 5,
+    "slug": {
+      "id": "produktivitas-hauling-batubara",
+      "en": "coal-hauling-productivity"
+    },
+    "id": {
+      "cat": "Produksi & Operasional",
+      "title": "Produktivitas hauling batubara: siklus, ritase, dan match factor",
+      "excerpt": "Produktivitas angkut ditentukan oleh hal-hal kecil yang berulang ratusan kali per shift: waktu muat, antrean, kecepatan di jalan angkut, dan jumlah truk per alat muat.",
+      "body": [
+        [
+          "p",
+          "Di tambang batubara, tonase harian adalah hasil dari pekerjaan yang berulang ratusan kali per shift. Satu menit yang hilang di setiap siklus terdengar kecil, tetapi dikalikan jumlah unit dan jumlah ritase, dampaknya bisa setara dengan beberapa jam produksi."
+        ],
+        [
+          "h",
+          "Memecah waktu siklus"
+        ],
+        [
+          "p",
+          "Waktu siklus truk (cycle time) bisa dipecah menjadi beberapa bagian, dan setiap bagian punya penyebab yang berbeda:"
+        ],
+        [
+          "ul",
+          [
+            "Antre dan manuver di front loading.",
+            "Waktu muat oleh excavator.",
+            "Perjalanan bermuatan di jalan angkut.",
+            "Antre dan dumping di stockpile atau hopper.",
+            "Perjalanan kembali kosong."
+          ]
+        ],
+        [
+          "p",
+          "Dengan memecah siklus, diskusi tidak lagi berhenti di \"ritase kurang\", tetapi langsung ke bagian mana yang perlu diperbaiki."
+        ],
+        [
+          "h",
+          "Rumus produktivitas sederhana"
+        ],
+        [
+          "f",
+          "Produktivitas truk (ton/jam) = (60 / waktu siklus dalam menit) × muatan per ritase × efisiensi kerja"
+        ],
+        [
+          "p",
+          "Rumus ini membantu melihat pengaruh setiap faktor. Memperpendek siklus dan memastikan muatan sesuai kapasitas sama pentingnya dengan menambah jam kerja."
+        ],
+        [
+          "h",
+          "Match factor: keseimbangan truk dan alat muat"
+        ],
+        [
+          "f",
+          "MF = (jumlah truk × jumlah bucket per truk × waktu siklus bucket) / (jumlah alat muat × waktu siklus truk)"
+        ],
+        [
+          "ul",
+          [
+            "MF kurang dari 1: truk kurang, alat muat sering menunggu.",
+            "MF lebih dari 1: truk berlebih, truk mengantre di front.",
+            "MF mendekati 1: armada seimbang."
+          ]
+        ],
+        [
+          "h",
+          "Peran pengawas di lapangan"
+        ],
+        [
+          "p",
+          "Banyak perbaikan siklus tidak membutuhkan investasi: menjaga front loading tetap rapi, memperbaiki titik jalan yang bergelombang, mengatur ulang jumlah truk per fleet saat jarak angkut berubah, dan memastikan pergantian operator saat istirahat tidak membuat unit diam. Semua itu dimulai dari data siklus dan ritase yang dicatat dengan konsisten."
+        ]
+      ]
+    },
+    "en": {
+      "cat": "Production & Operations",
+      "title": "Coal hauling productivity: cycle time, trips and match factor",
+      "excerpt": "Hauling productivity is decided by small things repeated hundreds of times a shift: loading time, queues, haul road speed, and the number of trucks per loader.",
+      "body": [
+        [
+          "p",
+          "In coal mining, daily tonnage is the result of work repeated hundreds of times per shift. One minute lost per cycle sounds small, but multiplied by the number of units and trips, it can equal several hours of production."
+        ],
+        [
+          "h",
+          "Breaking down the cycle"
+        ],
+        [
+          "p",
+          "A truck's cycle time can be broken into parts, and each part has different causes:"
+        ],
+        [
+          "ul",
+          [
+            "Queuing and spotting at the loading front.",
+            "Loading time by the excavator.",
+            "Loaded travel on the haul road.",
+            "Queuing and dumping at the stockpile or hopper.",
+            "Empty return travel."
+          ]
+        ],
+        [
+          "p",
+          "Breaking the cycle down moves the discussion from \"not enough trips\" straight to which part needs fixing."
+        ],
+        [
+          "h",
+          "A simple productivity formula"
+        ],
+        [
+          "f",
+          "Truck productivity (t/h) = (60 / cycle time in minutes) × payload per trip × job efficiency"
+        ],
+        [
+          "p",
+          "The formula shows the effect of each factor. Shortening the cycle and loading to rated capacity matter as much as adding working hours."
+        ],
+        [
+          "h",
+          "Match factor: balancing trucks and loaders"
+        ],
+        [
+          "f",
+          "MF = (number of trucks × bucket passes per truck × bucket cycle time) / (number of loaders × truck cycle time)"
+        ],
+        [
+          "ul",
+          [
+            "MF below 1: too few trucks, the loader waits.",
+            "MF above 1: too many trucks, trucks queue at the front.",
+            "MF close to 1: a balanced fleet."
+          ]
+        ],
+        [
+          "h",
+          "The supervisor's role on the ground"
+        ],
+        [
+          "p",
+          "Many cycle improvements need no investment: keeping the loading front tidy, fixing rough spots on the road, re-balancing trucks per fleet when haul distance changes, and making sure operator changeovers at breaks do not leave units idle. It all starts with consistently recorded cycle and trip data."
+        ]
+      ]
+    }
+  },
+  {
+    "cat": "manpower",
+    "date": "2026-12-07",
+    "read": 4,
+    "slug": {
+      "id": "roster-shift-12-jam",
+      "en": "12-hour-shift-rosters"
+    },
+    "id": {
+      "cat": "Manpower",
+      "title": "Roster shift 12 jam: menjaga target tanpa mengorbankan kebugaran operator",
+      "excerpt": "Roster yang baik bukan hanya mengisi kursi unit, tetapi juga menjaga operator tetap segar dan siap. Ini beberapa prinsip yang saya pegang saat mengatur manpower.",
+      "body": [
+        [
+          "p",
+          "Shift 12 jam adalah hal biasa di tambang. Tantangannya bukan sekadar mengisi setiap unit dengan operator, tetapi memastikan operator yang duduk di kabin dalam kondisi segar, kompeten untuk unit itu, dan tahu apa yang diharapkan darinya."
+        ],
+        [
+          "h",
+          "Mulai dari kebutuhan, bukan dari daftar nama"
+        ],
+        [
+          "p",
+          "Roster yang baik disusun dari rencana produksi: berapa unit yang harus berjalan per shift, di front mana, dan unit jenis apa. Dari situ baru ditentukan jumlah operator per kompetensi, ditambah cadangan untuk izin, sakit, dan cuti."
+        ],
+        [
+          "h",
+          "Kompetensi sebagai dasar penempatan"
+        ],
+        [
+          "ul",
+          [
+            "Gunakan matriks kompetensi: siapa yang boleh dan terbiasa mengoperasikan unit apa.",
+            "Hindari menempatkan operator baru di front paling sulit tanpa pendampingan.",
+            "Rotasi yang terencana membantu operator menambah kompetensi tanpa mengganggu produksi."
+          ]
+        ],
+        [
+          "h",
+          "Kebugaran adalah bagian dari keselamatan"
+        ],
+        [
+          "p",
+          "Kelelahan meningkatkan risiko insiden, terutama di jam-jam rawan pada shift malam. Pengawas perlu memastikan istirahat benar-benar dipakai untuk istirahat, mendengarkan operator yang menyampaikan kondisi kurang fit, dan menyiapkan pengganti tanpa membuat operator merasa bersalah. Kebijakan pengelolaan kelelahan di setiap perusahaan menjadi acuan utamanya."
+        ],
+        [
+          "h",
+          "Data kehadiran membuat masalah terlihat lebih awal"
+        ],
+        [
+          "p",
+          "Pencatatan kehadiran dan ketidakhadiran per operator, per kru, dan per hari membantu melihat pola: hari tertentu yang sering kosong, kru yang kekurangan cadangan, atau operator yang perlu dibina. Dengan data ini, ketidakhadiran mendadak bisa ditangani dengan tenang, dan target produksi tetap terjaga."
+        ],
+        [
+          "h",
+          "Hubungan kerja tetap kunci"
+        ],
+        [
+          "p",
+          "Roster di atas kertas hanya berjalan jika tim saling percaya. Komunikasi yang terbuka, perlakuan yang adil saat membagi shift dan front, serta penghargaan untuk operator yang disiplin, dalam pengalaman saya, membantu menurunkan ketidakhadiran dan pergantian operator baru."
+        ]
+      ]
+    },
+    "en": {
+      "cat": "Manpower",
+      "title": "12-hour shift rosters: hitting targets without wearing out operators",
+      "excerpt": "A good roster does more than fill seats; it keeps operators fresh and ready. Here are the principles I follow when managing manpower.",
+      "body": [
+        [
+          "p",
+          "Twelve-hour shifts are normal in mining. The challenge is not just putting an operator in every unit, but making sure the person in the cab is rested, competent on that unit, and clear on what is expected."
+        ],
+        [
+          "h",
+          "Start from demand, not from a list of names"
+        ],
+        [
+          "p",
+          "A good roster starts from the production plan: how many units must run per shift, at which fronts, and of what type. Only then do you set operator numbers per competency, plus backups for leave, sickness, and permits."
+        ],
+        [
+          "h",
+          "Competency drives assignment"
+        ],
+        [
+          "ul",
+          [
+            "Use a competency matrix: who is authorised and experienced on which unit.",
+            "Avoid placing new operators at the hardest front without a buddy.",
+            "Planned rotation builds competency without hurting production."
+          ]
+        ],
+        [
+          "h",
+          "Fitness is part of safety"
+        ],
+        [
+          "p",
+          "Fatigue raises incident risk, especially in the vulnerable hours of a night shift. Supervisors need to make sure breaks are actually used for rest, listen to operators who report not feeling fit, and arrange a replacement without making them feel guilty. Each company's fatigue management policy is the main reference."
+        ],
+        [
+          "h",
+          "Attendance data shows problems early"
+        ],
+        [
+          "p",
+          "Recording attendance and absence per operator, per crew, and per day reveals patterns: days that are often short, crews without enough backups, or operators who need coaching. With this data, sudden absences can be handled calmly and production targets stay on track."
+        ],
+        [
+          "h",
+          "Working relationships remain key"
+        ],
+        [
+          "p",
+          "A roster on paper only works when the team trusts each other. Open communication, fair allocation of shifts and fronts, and recognition for disciplined operators have, in my experience, helped reduce absenteeism and new-operator turnover."
+        ]
+      ]
+    }
+  },
+  {
+    "cat": "data",
+    "date": "2026-12-07",
+    "read": 5,
+    "slug": {
+      "id": "data-analytics-di-operasi-tambang",
+      "en": "data-analytics-in-mining-operations"
+    },
+    "id": {
+      "cat": "Data & Teknologi",
+      "title": "Data analytics di operasi tambang: dari catatan lapangan ke keputusan",
+      "excerpt": "Setiap shift menghasilkan banyak data: ritase, jam alat, kehadiran, BBM. Nilainya baru muncul ketika data itu rapi, dibaca rutin, dan dipakai untuk mengambil keputusan.",
+      "body": [
+        [
+          "p",
+          "Setiap shift di tambang menghasilkan banyak data: ritase per unit, jam kerja dan jam breakdown, kehadiran operator, konsumsi BBM, sampai temuan inspeksi. Sering kali data ini hanya berakhir sebagai laporan yang dikirim lalu disimpan. Data analytics adalah cara membuat data yang sama menjawab pertanyaan operasional: apa yang terjadi, mengapa, dan apa yang perlu dilakukan besok."
+        ],
+        [
+          "h",
+          "Empat tingkat analisis"
+        ],
+        [
+          "ul",
+          [
+            "Deskriptif: apa yang terjadi? Misalnya total ritase dan tonase per fleet hari ini.",
+            "Diagnostik: mengapa terjadi? Misalnya ritase turun karena antrean di front loading atau unit breakdown.",
+            "Prediktif: apa yang kemungkinan terjadi? Misalnya unit dengan pola jam breakdown meningkat berisiko rusak lagi.",
+            "Preskriptif: apa yang sebaiknya dilakukan? Misalnya memindahkan dua truk ke fleet lain agar match factor seimbang."
+          ]
+        ],
+        [
+          "p",
+          "Sebagian besar manfaat di lapangan sudah bisa didapat dari dua tingkat pertama, asalkan dilakukan dengan konsisten."
+        ],
+        [
+          "h",
+          "Data yang rapi lebih penting daripada alat yang canggih"
+        ],
+        [
+          "p",
+          "Analisis yang baik dimulai dari pencatatan yang baik. Beberapa prinsip sederhana:"
+        ],
+        [
+          "ul",
+          [
+            "Satu baris untuk satu kejadian: satu ritase, satu kejadian breakdown, atau satu operator per shift.",
+            "Kode yang seragam untuk unit, operator, front, dan jenis downtime, bukan teks bebas.",
+            "Tanggal, shift, dan jam dicatat dengan format yang sama.",
+            "Data dimasukkan sedekat mungkin dengan waktu kejadian, misalnya lewat formulir digital di HP."
+          ]
+        ],
+        [
+          "h",
+          "Dari kertas ke Google Sheets"
+        ],
+        [
+          "p",
+          "Untuk banyak tim, langkah pertama digitalisasi tidak harus sistem mahal. Formulir digital yang terhubung ke Google Sheets sudah cukup untuk mengumpulkan data ritase, P2H, atau kehadiran dari lapangan. Dengan sedikit otomasi menggunakan Google Apps Script, rekap harian dan pengingat bisa berjalan sendiri, sehingga pengawas punya lebih banyak waktu di lapangan."
+        ],
+        [
+          "h",
+          "Indikator yang layak dipantau"
+        ],
+        [
+          "ul",
+          [
+            "Produksi: tonase dan ritase per fleet, per unit, dan per operator.",
+            "Alat: PA, MA, UA, EU, serta penyebab downtime terbanyak.",
+            "Manpower: tingkat kehadiran, ketersediaan operator per kompetensi, dan jam lembur.",
+            "Biaya: konsumsi BBM per jam atau per ton.",
+            "K3: temuan inspeksi, near miss, dan tindak lanjutnya."
+          ]
+        ],
+        [
+          "h",
+          "Dashboard yang dibaca, bukan hanya dibuat"
+        ],
+        [
+          "p",
+          "Dashboard yang baik menjawab sedikit pertanyaan dengan jelas: apakah target hari ini tercapai, apa tiga penyebab terbesar jika tidak, dan unit atau kru mana yang perlu perhatian. Dashboard sebaiknya dibahas singkat di awal shift atau di rapat harian, agar angka benar-benar berubah menjadi tindakan."
+        ],
+        [
+          "h",
+          "Penutup"
+        ],
+        [
+          "p",
+          "Data analytics di tambang bukan pekerjaan terpisah dari operasi. Ia adalah kebiasaan: mencatat dengan rapi, membaca angka setiap hari, dan berani mengubah cara kerja berdasarkan apa yang ditunjukkan data."
+        ]
+      ]
+    },
+    "en": {
+      "cat": "Data & Technology",
+      "title": "Data analytics in mining operations: from field records to decisions",
+      "excerpt": "Every shift produces plenty of data: trips, equipment hours, attendance, fuel. Its value only appears when the data is clean, read regularly, and used to make decisions.",
+      "body": [
+        [
+          "p",
+          "Every shift on a mine site produces plenty of data: trips per unit, working and breakdown hours, operator attendance, fuel consumption, and inspection findings. Too often it ends up as a report that is sent and filed. Data analytics is how the same data starts answering operational questions: what happened, why, and what needs to change tomorrow."
+        ],
+        [
+          "h",
+          "Four levels of analysis"
+        ],
+        [
+          "ul",
+          [
+            "Descriptive: what happened? For example total trips and tonnage per fleet today.",
+            "Diagnostic: why did it happen? For example trips dropped because of queues at the loading front or a breakdown.",
+            "Predictive: what is likely to happen? For example a unit with rising breakdown hours is at risk of failing again.",
+            "Prescriptive: what should we do? For example move two trucks to another fleet to balance the match factor."
+          ]
+        ],
+        [
+          "p",
+          "Most of the value in the field already comes from the first two levels, as long as they are done consistently."
+        ],
+        [
+          "h",
+          "Clean data matters more than fancy tools"
+        ],
+        [
+          "p",
+          "Good analysis starts with good records. A few simple principles:"
+        ],
+        [
+          "ul",
+          [
+            "One row per event: one trip, one breakdown, or one operator per shift.",
+            "Consistent codes for units, operators, fronts, and downtime types, not free text.",
+            "Dates, shifts, and times recorded in the same format.",
+            "Data entered as close as possible to when it happens, for example through a digital form on a phone."
+          ]
+        ],
+        [
+          "h",
+          "From paper to Google Sheets"
+        ],
+        [
+          "p",
+          "For many teams, the first step in digitizing does not need an expensive system. A digital form linked to Google Sheets is enough to collect trip, pre-start check, or attendance data from the field. With a little automation in Google Apps Script, daily summaries and reminders can run on their own, giving supervisors more time in the field."
+        ],
+        [
+          "h",
+          "Indicators worth tracking"
+        ],
+        [
+          "ul",
+          [
+            "Production: tonnage and trips per fleet, per unit, and per operator.",
+            "Equipment: PA, MA, UA, EU, and the top causes of downtime.",
+            "Manpower: attendance rate, operator availability per competency, and overtime hours.",
+            "Cost: fuel consumption per hour or per tonne.",
+            "OHS: inspection findings, near misses, and their follow-up."
+          ]
+        ],
+        [
+          "h",
+          "Dashboards that get read, not just built"
+        ],
+        [
+          "p",
+          "A good dashboard answers a few questions clearly: did we hit today's target, what are the three biggest reasons if not, and which units or crews need attention. It should be reviewed briefly at the start of a shift or in the daily meeting, so the numbers actually turn into action."
+        ],
+        [
+          "h",
+          "Closing thought"
+        ],
+        [
+          "p",
+          "Data analytics in mining is not separate from operations. It is a habit: record cleanly, read the numbers every day, and be willing to change how we work based on what the data shows."
+        ]
+      ]
+    }
+  }
+]

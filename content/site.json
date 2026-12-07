@@ -1,0 +1,935 @@
+{
+  "siteUrl": "https://asholihin1705.github.io/portofolio-persona-branding/",
+  "name": "Ahmad Sholihin",
+  "nameWithTitle": "Ahmad Sholihin, S.Kom",
+  "tagline": "Mining Operations | Production | SHE | Data & Technology",
+  "contact": {
+    "whatsapp": "6281255083950",
+    "whatsappDisplay": "+62 812-5508-3950",
+    "email": "ahmadsholihin1705@gmail.com",
+    "linkedin": "https://www.linkedin.com/in/ahmadsholihin/",
+    "linkedinDisplay": "linkedin.com/in/ahmadsholihin"
+  },
+  "categories": {
+    "mining": {
+      "id": "Mining Operations",
+      "en": "Mining Operations"
+    },
+    "excel": {
+      "id": "Excel & Reporting",
+      "en": "Excel & Reporting"
+    },
+    "apps": {
+      "id": "Apps & Google Apps Script",
+      "en": "Apps & Google Apps Script"
+    },
+    "she": {
+      "id": "SHE / K3",
+      "en": "SHE / OHS"
+    }
+  },
+  "lang": {
+    "id": {
+      "htmlLang": "id",
+      "locale": "id_ID",
+      "title": "Ahmad Sholihin – Production Officer, Manpower & Equipment System | Tambang Batubara",
+      "description": "Production Officer dengan 6+ tahun pengalaman operasional tambang batubara, bersertifikat BNSP POP & AK3 Umum, dan Sarjana Teknik Informatika. Mengelola manpower dan sistem alat berat berbasis data.",
+      "switchLabel": "EN",
+      "switchAria": "Switch to English",
+      "menu": "Menu",
+      "role": "Production Officer · Manpower & Equipment System",
+      "ctaCv": "Unduh CV",
+      "available": "Siap ditempatkan di seluruh Indonesia",
+      "heroAlt": "Ahmad Sholihin mengenakan APD lengkap di depan armada dump truck di area tambang",
+      "experience": [
+        {
+          "role": "Production Officer",
+          "company": "PT Mandala Karya Prima",
+          "industry": "Pertambangan",
+          "period": "November 2026 – Sekarang",
+          "current": true,
+          "points": [
+            "Lingkup kerja mencakup ±700 operator alat berat."
+          ],
+          "start": "2026-11",
+          "end": null,
+          "mining": true
+        },
+        {
+          "role": "Foreman Equipment",
+          "company": "PT Bukit Makmur Mandiri Utama (BUMA)",
+          "industry": "Pertambangan Batubara",
+          "period": "Oktober 2024 – September 2026",
+          "note": "Memulai sebagai Operator Produksi, dipromosikan menjadi Foreman Equipment",
+          "points": [
+            "Merencanakan, mengawasi, dan mengoptimalkan manpower serta armada alat berat agar sesuai kebutuhan produksi harian.",
+            "Memimpin briefing pra-shift: target produksi, kondisi medan, dan pengingat SOP K3.",
+            "Menangani pergantian operator, penempatan sesuai keahlian, dan ketidakhadiran mendadak tanpa mengganggu target produksi.",
+            "Mengawasi armada Dump Truck Komatsu HD785 & Caterpillar 777, memantau ketersediaan harian, dan melaporkan kerusakan sejak dini."
+          ],
+          "start": "2024-10",
+          "end": "2026-09",
+          "mining": true
+        },
+        {
+          "role": "IT Support Implementator",
+          "company": "PT Gracia Visi Pratama",
+          "industry": "Teknologi Alat Kesehatan",
+          "period": "April 2024 – September 2024",
+          "points": [
+            "Instalasi, konfigurasi, dan pengujian perangkat lunak yang terintegrasi dengan alat laboratorium.",
+            "Pemeliharaan, troubleshooting, dan perbaikan database pelanggan.",
+            "Menyusun laporan kustom sesuai kebutuhan laboratorium serta memberi dukungan teknis dan pelatihan pengguna."
+          ],
+          "start": "2024-04",
+          "end": "2024-09",
+          "mining": false
+        },
+        {
+          "role": "Fasilitator / Mentor Data Analytics & Machine Learning",
+          "company": "PT Dicoding Indonesia",
+          "industry": "Pendidikan Teknologi",
+          "period": "Februari 2022 – Maret 2024",
+          "points": [
+            "Membimbing peserta jalur Data Science, Machine Learning, dan Front-End Web Development melalui konsultasi, diskusi, dan code review.",
+            "Mengevaluasi tugas dan proyek akhir, termasuk memastikan bebas plagiarisme."
+          ],
+          "start": "2022-02",
+          "end": "2024-03",
+          "mining": false
+        },
+        {
+          "role": "Operator Produksi (HD785 Komatsu)",
+          "company": "PT Bukit Makmur Mandiri Utama (BUMA)",
+          "industry": "Pertambangan Batubara",
+          "period": "Oktober 2013 – Januari 2018",
+          "points": [
+            "Mengoperasikan unit angkut produksi di site Sungai Danau Jaya."
+          ],
+          "start": "2013-10",
+          "end": "2018-01",
+          "mining": true
+        }
+      ],
+      "education": {
+        "degree": "S1 Teknik Informatika",
+        "school": "Universitas Dian Nuswantoro",
+        "period": "2018 – 2022",
+        "detail": "IPK 3,82 (Cum Laude) · Fokus: Data Science, Analisis Data, Sistem Informasi Manajemen"
+      },
+      "cv": {
+        "summaryTitle": "Ringkasan Profil",
+        "expTitle": "Pengalaman Kerja",
+        "eduTitle": "Pendidikan",
+        "certTitle": "Sertifikasi",
+        "skillsTitle": "Keahlian",
+        "extraTitle": "Informasi Tambahan",
+        "extra": [
+          "Bersedia ditempatkan di seluruh wilayah Indonesia",
+          "Siap bekerja dengan sistem roster & shift 12 jam"
+        ],
+        "file": "files/cv-ahmad-sholihin-id.pdf",
+        "web": "Portofolio"
+      },
+      "waMessage": "Halo Pak Ahmad, saya melihat portofolio Anda dan ingin berdiskusi.",
+      "location": "Semarang, Jawa Tengah",
+      "durYear": "thn",
+      "durMonth": "bln",
+      "totalMining": "Total masa kerja di pertambangan",
+      "present": "Sekarang",
+      "sections": {
+        "home": [
+          "beranda",
+          "Beranda"
+        ],
+        "about": [
+          "tentang",
+          "Tentang"
+        ],
+        "experience": [
+          "pengalaman",
+          "Pengalaman"
+        ],
+        "skills": [
+          "keahlian",
+          "Keahlian"
+        ],
+        "certs": [
+          "sertifikasi",
+          "Sertifikasi"
+        ],
+        "projects": [
+          "proyek",
+          "Proyek"
+        ],
+        "insights": [
+          "wawasan",
+          "Insights"
+        ],
+        "contact": [
+          "kontak",
+          "Kontak"
+        ]
+      },
+      "ctaContact": "Hubungi Saya",
+      "skip": "Langsung ke konten",
+      "heroSummary": "Praktisi tambang batubara yang tumbuh dari operator produksi hingga Foreman Equipment, kini Production Officer. Saya mengelola manpower dan sistem alat berat dengan disiplin K3 dan keputusan berbasis data.",
+      "strengths": [
+        "Lingkup kerja ±700 operator alat berat",
+        "Pengawas Operasional Pertama (POP)",
+        "Ahli K3 Umum BNSP",
+        "Sarjana Teknik Informatika, Cum Laude"
+      ],
+      "stats": [
+        {
+          "value": 6,
+          "suffix": "+",
+          "label": "Tahun di pertambangan"
+        },
+        {
+          "value": 700,
+          "prefix": "±",
+          "label": "Operator alat berat dalam lingkup kerja"
+        },
+        {
+          "value": 4,
+          "label": "Sertifikasi kompetensi BNSP"
+        },
+        {
+          "value": 3.82,
+          "decimals": 2,
+          "label": "IPK, lulus Cum Laude"
+        }
+      ],
+      "scroll": "Gulir",
+      "about": {
+        "kicker": "Tentang saya",
+        "title": "Lapangan tambang dan data, dalam satu orang",
+        "alt": "Ahmad Sholihin berdiri di area tambang dengan APD lengkap",
+        "profile": [
+          "Saya adalah praktisi operasional tambang batubara yang memulai karier sebagai operator produksi dan berkembang menjadi Foreman Equipment di PT Bukit Makmur Mandiri Utama (BUMA). Sehari-hari saya memastikan ketersediaan personel dan alat sesuai kebutuhan produksi, memimpin briefing keselamatan pra-shift, serta memantau kinerja armada dump truck. Saat ini saya menjabat sebagai Production Officer di PT Mandala Karya Prima dengan lingkup kerja sekitar 700 operator alat berat.",
+          "Latar belakang saya sebagai Sarjana Teknik Informatika (Cum Laude) dan pengalaman sebagai mentor Data Analytics membuat saya terbiasa mengubah data lapangan, seperti kehadiran, ritase, dan kondisi alat, menjadi laporan yang membantu pengambilan keputusan.",
+          "Saya terbiasa bekerja dengan sistem roster dan shift 12 jam, disiplin terhadap prosedur K3, dan berkomitmen pada target zero accident."
+        ],
+        "pillarsTitle": "Dua dunia yang saya gabungkan",
+        "pillars": [
+          {
+            "title": "Pertambangan",
+            "text": "Lebih dari 6 tahun di operasi tambang batubara: operator HD785 Komatsu, Foreman Equipment di BUMA, dan kini Production Officer dengan lingkup ±700 operator."
+          },
+          {
+            "title": "Teknologi",
+            "text": "S1 Teknik Informatika, mentor Data Analytics & Machine Learning di Dicoding, serta IT Support Implementator untuk software laboratorium."
+          }
+        ],
+        "journeyTitle": "Perjalanan karier",
+        "journey": [
+          [
+            "2013",
+            "Operator Produksi HD785 Komatsu di BUMA"
+          ],
+          [
+            "2018",
+            "Kuliah S1 Teknik Informatika, UDINUS"
+          ],
+          [
+            "2022",
+            "Lulus Cum Laude · Mentor Data di Dicoding"
+          ],
+          [
+            "2024",
+            "IT Support · kembali ke BUMA hingga Foreman Equipment"
+          ],
+          [
+            "2026",
+            "Production Officer, PT Mandala Karya Prima"
+          ]
+        ],
+        "goalTitle": "Arah karier",
+        "goal": "Berkembang di jalur Production Officer, Manpower, dan Equipment System: membangun sistem pengelolaan tenaga kerja dan alat berat berbasis data agar operasi tambang lebih aman, produktif, dan terukur."
+      },
+      "expKicker": "Pengalaman kerja",
+      "expTitle": "Dari kabin operator ke kantor produksi",
+      "eduLabel": "Pendidikan",
+      "skillsKicker": "Keahlian",
+      "skillsTitle": "Enam bidang keahlian",
+      "skills": [
+        {
+          "icon": "truck",
+          "title": "Mining Operations",
+          "items": [
+            "Pengawasan Komatsu HD785 & CAT 777",
+            "Pemantauan ketersediaan armada",
+            "Koordinasi area penggalian & penimbangan",
+            "Optimalisasi rute angkut",
+            "Penyesuaian kondisi medan & cuaca"
+          ]
+        },
+        {
+          "icon": "target",
+          "title": "Production Management",
+          "items": [
+            "Target tonase & ritase harian",
+            "Roster & shift 12 jam",
+            "Penempatan operator sesuai keahlian",
+            "Evaluasi kinerja individu & tim",
+            "Pengendalian biaya operasional"
+          ]
+        },
+        {
+          "icon": "shield",
+          "title": "SHE / K3",
+          "items": [
+            "Briefing keselamatan pra-shift",
+            "Inspeksi alat & APD",
+            "Identifikasi bahaya area kerja",
+            "Budaya keselamatan tim",
+            "Target Zero Accident"
+          ]
+        },
+        {
+          "icon": "chart",
+          "title": "Excel & Data Analytics",
+          "items": [
+            "Produktivitas per operator",
+            "Kinerja per unit alat",
+            "Efisiensi siklus & ritase",
+            "Konsumsi BBM & suku cadang",
+            "Laporan mingguan/bulanan"
+          ]
+        },
+        {
+          "icon": "code",
+          "title": "Google Apps Script",
+          "items": [
+            "Otomasi Google Sheets",
+            "Formulir & pencatatan digital",
+            "Laporan otomatis",
+            "Sistem roster operator"
+          ]
+        },
+        {
+          "icon": "cpu",
+          "title": "IT & Digital Solutions",
+          "items": [
+            "Instalasi & konfigurasi software",
+            "Database & query",
+            "Laporan kustom",
+            "Troubleshooting & dukungan teknis",
+            "Front-end web dasar"
+          ]
+        }
+      ],
+      "certKicker": "Sertifikasi",
+      "certTitle": "Kompetensi yang terverifikasi",
+      "certs": [
+        {
+          "name": "Pengawas Operasional Pertama (POP)",
+          "issuer": "BNSP",
+          "tag": "Pertambangan",
+          "valid": "2025 – 2030"
+        },
+        {
+          "name": "Ahli Keselamatan & Kesehatan Kerja (AK3) Umum",
+          "issuer": "BNSP",
+          "tag": "K3",
+          "valid": "2026 – 2029"
+        },
+        {
+          "name": "Database Management",
+          "issuer": "BNSP",
+          "tag": "Data"
+        },
+        {
+          "name": "Web Development",
+          "issuer": "BNSP",
+          "tag": "Teknologi"
+        },
+        {
+          "name": "SIM B II Umum",
+          "issuer": "Korlantas Polri",
+          "tag": "Lisensi",
+          "valid": "s.d. 2028"
+        }
+      ],
+      "certNote": "Nomor sertifikat dapat ditunjukkan saat proses rekrutmen.",
+      "projKicker": "Portofolio & proyek",
+      "projTitle": "Masalah nyata, solusi lapangan",
+      "filterAll": "Semua",
+      "labels": {
+        "problem": "Masalah",
+        "solution": "Solusi",
+        "process": "Proses",
+        "result": "Hasil",
+        "open": "Lihat studi kasus"
+      },
+      "projects": [
+        {
+          "cat": "mining",
+          "title": "Pengawasan Armada HD785 & CAT 777",
+          "problem": "Target produksi harian bergantung pada ketersediaan armada dump truck; kerusakan yang terlambat diketahui membuat unit berhenti lama dan biaya perbaikan tinggi.",
+          "solution": "Pemantauan ketersediaan dan kondisi unit setiap hari, dengan pelaporan kerusakan sejak dini.",
+          "process": "Memastikan unit beroperasi sesuai SOP, mencatat kondisi alat, dan berkoordinasi untuk perbaikan sebelum kerusakan membesar.",
+          "result": "Kerusakan berat dan biaya perbaikan tinggi dapat dicegah, ketersediaan armada terjaga untuk target harian."
+        },
+        {
+          "cat": "mining",
+          "title": "Manpower & Roster Shift 12 Jam",
+          "problem": "Ketidakhadiran mendadak operator pada sistem shift 12 jam langsung mengganggu produksi.",
+          "solution": "Penempatan operator sesuai keahlian dan penyiapan pengganti.",
+          "process": "Menyusun roster, menangani pergantian operator, dan membangun hubungan kerja yang harmonis dengan tim.",
+          "result": "Target produksi tetap tercapai; ketidakhadiran dan pergantian operator baru menurun."
+        },
+        {
+          "cat": "excel",
+          "title": "Laporan Produktivitas Operator & Unit",
+          "problem": "Manajemen membutuhkan gambaran kinerja per operator dan per unit alat untuk mengambil keputusan.",
+          "solution": "Laporan berkala berbasis data ritase, siklus, BBM, dan suku cadang.",
+          "process": "Mengumpulkan data lapangan, mengolahnya menjadi indikator kinerja, lalu menyajikan tren dan masalah.",
+          "result": "Tren masalah dan peluang perbaikan lebih cepat terlihat dalam laporan mingguan/bulanan."
+        },
+        {
+          "cat": "apps",
+          "title": "Laporan Kustom Software Laboratorium",
+          "problem": "Klien laboratorium membutuhkan laporan sesuai spesifikasi instansi dan database yang andal.",
+          "solution": "Custom report serta perbaikan dan pemeliharaan database.",
+          "process": "Menganalisis kebutuhan informasi, menulis query, menguji laporan, dan melatih pengguna.",
+          "result": "Integritas data terjaga dan laporan sesuai kebutuhan operasional klien."
+        },
+        {
+          "cat": "apps",
+          "title": "Mentor Data Analytics & Machine Learning",
+          "problem": "Peserta kelas daring membutuhkan pendampingan agar lulus sesuai standar dan integritas akademik.",
+          "solution": "Sesi konsultasi rutin, diskusi, dan code review.",
+          "process": "Membimbing di jalur Data Science, Machine Learning, dan Front-End, serta mengevaluasi proyek akhir.",
+          "result": "Peserta didampingi hingga lulus seluruh kelas dalam jalur pembelajaran."
+        },
+        {
+          "cat": "she",
+          "title": "Briefing Pra-Shift & Zero Accident",
+          "problem": "Area tambang berisiko tinggi; tim perlu pengingat keselamatan yang konsisten setiap shift.",
+          "solution": "Briefing pra-shift harian yang menggabungkan target produksi dan K3.",
+          "process": "Menyampaikan target, kondisi medan, dan pengingat SOP K3 sebelum setiap shift dimulai.",
+          "result": "Disiplin prosedur keselamatan tim terjaga menuju target zero accident."
+        },
+        {
+          "cat": "she",
+          "title": "Inspeksi Alat, APD & Identifikasi Bahaya",
+          "problem": "Alat dan personel harus bekerja dalam kondisi aman.",
+          "solution": "Inspeksi rutin sesuai kompetensi POP dan Ahli K3 Umum.",
+          "process": "Memeriksa alat dan APD, mengidentifikasi bahaya di area kerja, dan menindaklanjuti temuan.",
+          "result": "Potensi bahaya dikendalikan sebelum menjadi insiden."
+        }
+      ],
+      "soon": {
+        "badge": "Segera hadir",
+        "title": "Sistem Roster Operator (Google Apps Script)",
+        "text": "Studi kasus sistem roster dan penjadwalan operator akan ditambahkan.",
+        "cat": "apps"
+      },
+      "insKicker": "Insights",
+      "insTitle": "Catatan dari lapangan",
+      "insIntro": "Catatan singkat tentang keselamatan, produktivitas tambang batubara, pengelolaan alat, dan manpower.",
+      "insBadge": "Segera terbit",
+      "insights": [],
+      "contact": {
+        "kicker": "Kontak",
+        "title": "Mari bekerja sama",
+        "text": "Terbuka untuk peluang sebagai Production Officer, Manpower, atau Equipment System di seluruh Indonesia, serta kerja sama di bidang operasional tambang dan solusi data.",
+        "formTitle": "Formulir kerja sama",
+        "name": "Nama",
+        "company": "Perusahaan / instansi",
+        "purpose": "Keperluan",
+        "purposes": [
+          "Rekrutmen / tawaran kerja",
+          "Kerja sama / proyek",
+          "Lainnya"
+        ],
+        "message": "Pesan",
+        "sendWa": "Kirim via WhatsApp",
+        "sendMail": "Kirim via Email",
+        "formNote": "Pesan dikirim langsung lewat aplikasi WhatsApp atau email Anda. Website ini tidak menyimpan data apa pun.",
+        "mailSubject": "Peluang kerja sama dari portofolio",
+        "greeting": "Halo Pak Ahmad,"
+      },
+      "footerNote": "Portofolio profesional",
+      "backTop": "Kembali ke atas",
+      "validLabel": "Berlaku",
+      "art": {
+        "base": "artikel",
+        "read": "menit baca",
+        "more": "Baca artikel",
+        "back": "Kembali ke Insights",
+        "by": "Ditulis oleh",
+        "other": "Artikel lainnya",
+        "cta": "Butuh Production Officer yang memahami manpower dan sistem alat?",
+        "ctaBtn": "Hubungi Saya",
+        "months": [
+          "Januari",
+          "Februari",
+          "Maret",
+          "April",
+          "Mei",
+          "Juni",
+          "Juli",
+          "Agustus",
+          "September",
+          "Oktober",
+          "November",
+          "Desember"
+        ]
+      }
+    },
+    "en": {
+      "htmlLang": "en",
+      "locale": "en_US",
+      "title": "Ahmad Sholihin – Production Officer, Manpower & Equipment System | Coal Mining",
+      "description": "Production Officer with 6+ years in coal mining operations, BNSP-certified (POP & General OHS Expert), and an Informatics Engineering graduate. Managing manpower and heavy equipment systems with data.",
+      "switchLabel": "ID",
+      "switchAria": "Ganti ke Bahasa Indonesia",
+      "menu": "Menu",
+      "role": "Production Officer · Manpower & Equipment System",
+      "ctaCv": "Download CV",
+      "available": "Available for assignment anywhere in Indonesia",
+      "heroAlt": "Ahmad Sholihin in full PPE in front of a dump truck fleet at a mine site",
+      "experience": [
+        {
+          "role": "Production Officer",
+          "company": "PT Mandala Karya Prima",
+          "industry": "Mining",
+          "period": "November 2026 – Present",
+          "current": true,
+          "points": [
+            "Scope of work covers ~700 heavy equipment operators."
+          ],
+          "start": "2026-11",
+          "end": null,
+          "mining": true
+        },
+        {
+          "role": "Equipment Foreman",
+          "company": "PT Bukit Makmur Mandiri Utama (BUMA)",
+          "industry": "Coal Mining",
+          "period": "October 2024 – September 2026",
+          "note": "Started as Production Operator, promoted to Equipment Foreman",
+          "points": [
+            "Planned, supervised, and optimized crews and heavy equipment to meet daily production needs.",
+            "Led pre-shift briefings covering production targets, ground conditions, and OHS reminders.",
+            "Handled operator changeovers, competency-based assignments, and sudden absences without missing production targets.",
+            "Supervised Komatsu HD785 & Caterpillar 777 dump truck fleets, tracked daily availability, and reported faults early."
+          ],
+          "start": "2024-10",
+          "end": "2026-09",
+          "mining": true
+        },
+        {
+          "role": "IT Support Implementer",
+          "company": "PT Gracia Visi Pratama",
+          "industry": "Medical Device Technology",
+          "period": "April 2024 – September 2024",
+          "points": [
+            "Installed, configured, and tested software integrated with laboratory instruments.",
+            "Maintained, troubleshot, and repaired customer databases.",
+            "Built custom reports for laboratory clients and provided technical support and user training."
+          ],
+          "start": "2024-04",
+          "end": "2024-09",
+          "mining": false
+        },
+        {
+          "role": "Data Analytics & Machine Learning Facilitator / Mentor",
+          "company": "PT Dicoding Indonesia",
+          "industry": "Technology Education",
+          "period": "February 2022 – March 2024",
+          "points": [
+            "Mentored learners in Data Science, Machine Learning, and Front-End Web Development through consultations, discussions, and code reviews.",
+            "Assessed assignments and capstone projects, including plagiarism checks."
+          ],
+          "start": "2022-02",
+          "end": "2024-03",
+          "mining": false
+        },
+        {
+          "role": "Production Operator (Komatsu HD785)",
+          "company": "PT Bukit Makmur Mandiri Utama (BUMA)",
+          "industry": "Coal Mining",
+          "period": "October 2013 – January 2018",
+          "points": [
+            "Operated production haul units at the Sungai Danau Jaya site."
+          ],
+          "start": "2013-10",
+          "end": "2018-01",
+          "mining": true
+        }
+      ],
+      "education": {
+        "degree": "Bachelor of Informatics Engineering",
+        "school": "Universitas Dian Nuswantoro",
+        "period": "2018 – 2022",
+        "detail": "GPA 3.82 (Cum Laude) · Focus: Data Science, Data Analysis, Management Information Systems"
+      },
+      "cv": {
+        "summaryTitle": "Profile Summary",
+        "expTitle": "Work Experience",
+        "eduTitle": "Education",
+        "certTitle": "Certifications",
+        "skillsTitle": "Skills",
+        "extraTitle": "Additional Information",
+        "extra": [
+          "Available for assignment anywhere in Indonesia",
+          "Ready for roster systems & 12-hour shifts"
+        ],
+        "file": "files/cv-ahmad-sholihin-en.pdf",
+        "web": "Portfolio"
+      },
+      "waMessage": "Hello Mr. Ahmad, I saw your portfolio and would like to discuss an opportunity.",
+      "location": "Semarang, Central Java, Indonesia",
+      "durYear": "yr",
+      "durMonth": "mo",
+      "totalMining": "Total time in mining",
+      "present": "Present",
+      "sections": {
+        "home": [
+          "home",
+          "Home"
+        ],
+        "about": [
+          "about",
+          "About"
+        ],
+        "experience": [
+          "experience",
+          "Experience"
+        ],
+        "skills": [
+          "skills",
+          "Skills"
+        ],
+        "certs": [
+          "certifications",
+          "Certifications"
+        ],
+        "projects": [
+          "projects",
+          "Projects"
+        ],
+        "insights": [
+          "insights",
+          "Insights"
+        ],
+        "contact": [
+          "contact",
+          "Contact"
+        ]
+      },
+      "ctaContact": "Contact Me",
+      "skip": "Skip to content",
+      "heroSummary": "A coal mining professional who grew from production operator to Equipment Foreman, now a Production Officer. I manage manpower and heavy equipment systems with OHS discipline and data-driven decisions.",
+      "strengths": [
+        "Scope of ~700 heavy equipment operators",
+        "Certified Operational Supervisor (POP)",
+        "BNSP General OHS Expert",
+        "Informatics Engineering graduate, Cum Laude"
+      ],
+      "stats": [
+        {
+          "value": 6,
+          "suffix": "+",
+          "label": "Years in mining"
+        },
+        {
+          "value": 700,
+          "prefix": "~",
+          "label": "Heavy equipment operators in scope"
+        },
+        {
+          "value": 4,
+          "label": "BNSP competency certifications"
+        },
+        {
+          "value": 3.82,
+          "decimals": 2,
+          "label": "GPA, Cum Laude graduate"
+        }
+      ],
+      "scroll": "Scroll",
+      "about": {
+        "kicker": "About me",
+        "title": "The mine site and data, in one person",
+        "alt": "Ahmad Sholihin standing at a mine site in full PPE",
+        "profile": [
+          "I am a coal mining operations professional who started as a production operator and grew into an Equipment Foreman at PT Bukit Makmur Mandiri Utama (BUMA). My daily work is making sure crews and equipment match production needs, leading pre-shift safety briefings, and monitoring dump truck fleet performance. I currently work as a Production Officer at PT Mandala Karya Prima, with a scope of around 700 heavy equipment operators.",
+          "With a Bachelor's degree in Informatics Engineering (Cum Laude) and experience as a Data Analytics mentor, I turn field data such as attendance, haul cycles, and equipment condition into reports that support better decisions.",
+          "I am used to roster systems and 12-hour shifts, disciplined about OHS procedures, and committed to zero accidents."
+        ],
+        "pillarsTitle": "Two worlds I bring together",
+        "pillars": [
+          {
+            "title": "Mining",
+            "text": "6+ years in coal mining operations: Komatsu HD785 operator, Equipment Foreman at BUMA, and now Production Officer with a scope of ~700 operators."
+          },
+          {
+            "title": "Technology",
+            "text": "Informatics Engineering degree, Data Analytics & Machine Learning mentor at Dicoding, and IT Support Implementer for laboratory software."
+          }
+        ],
+        "journeyTitle": "Career journey",
+        "journey": [
+          [
+            "2013",
+            "Komatsu HD785 Production Operator at BUMA"
+          ],
+          [
+            "2018",
+            "Informatics Engineering degree, UDINUS"
+          ],
+          [
+            "2022",
+            "Cum Laude graduate · Data mentor at Dicoding"
+          ],
+          [
+            "2024",
+            "IT Support · back to BUMA, up to Equipment Foreman"
+          ],
+          [
+            "2026",
+            "Production Officer, PT Mandala Karya Prima"
+          ]
+        ],
+        "goalTitle": "Career direction",
+        "goal": "To grow along the Production Officer, Manpower, and Equipment System path: building data-driven workforce and heavy equipment management systems that make mining operations safer, more productive, and measurable."
+      },
+      "expKicker": "Work experience",
+      "expTitle": "From the operator's cab to the production office",
+      "eduLabel": "Education",
+      "skillsKicker": "Skills & expertise",
+      "skillsTitle": "Six areas of expertise",
+      "skills": [
+        {
+          "icon": "truck",
+          "title": "Mining Operations",
+          "items": [
+            "Komatsu HD785 & CAT 777 supervision",
+            "Fleet availability monitoring",
+            "Coordination with loading & weighbridge",
+            "Haul route optimization",
+            "Adapting to ground & weather conditions"
+          ]
+        },
+        {
+          "icon": "target",
+          "title": "Production Management",
+          "items": [
+            "Daily tonnage & trip targets",
+            "Rosters & 12-hour shifts",
+            "Operator assignment by competency",
+            "Individual & team performance reviews",
+            "Operating cost control"
+          ]
+        },
+        {
+          "icon": "shield",
+          "title": "SHE / OHS",
+          "items": [
+            "Pre-shift safety briefings",
+            "Equipment & PPE inspections",
+            "Hazard identification",
+            "Team safety culture",
+            "Zero Accident target"
+          ]
+        },
+        {
+          "icon": "chart",
+          "title": "Excel & Data Analytics",
+          "items": [
+            "Productivity per operator",
+            "Performance per unit",
+            "Cycle & trip efficiency",
+            "Fuel & spare part consumption",
+            "Weekly/monthly reports"
+          ]
+        },
+        {
+          "icon": "code",
+          "title": "Google Apps Script",
+          "items": [
+            "Google Sheets automation",
+            "Digital forms & logging",
+            "Automated reports",
+            "Operator roster system"
+          ]
+        },
+        {
+          "icon": "cpu",
+          "title": "IT & Digital Solutions",
+          "items": [
+            "Software installation & configuration",
+            "Databases & queries",
+            "Custom reports",
+            "Troubleshooting & technical support",
+            "Basic front-end web"
+          ]
+        }
+      ],
+      "certKicker": "Certifications",
+      "certTitle": "Verified competencies",
+      "certs": [
+        {
+          "name": "First-Level Operational Supervisor (POP)",
+          "issuer": "BNSP",
+          "tag": "Mining",
+          "valid": "2025 – 2030"
+        },
+        {
+          "name": "General Occupational Safety & Health Expert (AK3 Umum)",
+          "issuer": "BNSP",
+          "tag": "OHS",
+          "valid": "2026 – 2029"
+        },
+        {
+          "name": "Database Management",
+          "issuer": "BNSP",
+          "tag": "Data"
+        },
+        {
+          "name": "Web Development",
+          "issuer": "BNSP",
+          "tag": "Technology"
+        },
+        {
+          "name": "Class B II General Driving License",
+          "issuer": "Indonesian National Police",
+          "tag": "License",
+          "valid": "until 2028"
+        }
+      ],
+      "certNote": "Certificate numbers are available during the recruitment process.",
+      "projKicker": "Portfolio & projects",
+      "projTitle": "Real problems, field solutions",
+      "filterAll": "All",
+      "labels": {
+        "problem": "Problem",
+        "solution": "Solution",
+        "process": "Process",
+        "result": "Result",
+        "open": "View case study"
+      },
+      "projects": [
+        {
+          "cat": "mining",
+          "title": "HD785 & CAT 777 Fleet Supervision",
+          "problem": "Daily production depends on dump truck availability; faults found late mean long downtime and high repair costs.",
+          "solution": "Daily monitoring of unit availability and condition, with early fault reporting.",
+          "process": "Kept units operating per SOP, logged equipment condition, and coordinated repairs before faults grew.",
+          "result": "Major breakdowns and high repair costs were prevented and fleet availability supported daily targets."
+        },
+        {
+          "cat": "mining",
+          "title": "Manpower & 12-Hour Shift Rosters",
+          "problem": "Sudden operator absences on 12-hour shifts directly disrupt production.",
+          "solution": "Competency-based operator assignment with prepared backups.",
+          "process": "Built rosters, handled operator changeovers, and kept a harmonious working relationship with the crew.",
+          "result": "Production targets were met; absenteeism and new-operator turnover went down."
+        },
+        {
+          "cat": "excel",
+          "title": "Operator & Unit Productivity Reports",
+          "problem": "Management needs performance per operator and per unit to make decisions.",
+          "solution": "Periodic reports based on trip, cycle, fuel, and spare part data.",
+          "process": "Collected field data, turned it into performance indicators, and presented trends and issues.",
+          "result": "Problem trends and improvement opportunities surfaced faster in weekly/monthly reports."
+        },
+        {
+          "cat": "apps",
+          "title": "Custom Reports for Laboratory Software",
+          "problem": "Laboratory clients needed reports to their specifications and reliable databases.",
+          "solution": "Custom reports plus database repair and maintenance.",
+          "process": "Analyzed information needs, wrote queries, tested reports, and trained users.",
+          "result": "Data integrity was maintained and reports met clients' operational needs."
+        },
+        {
+          "cat": "apps",
+          "title": "Data Analytics & Machine Learning Mentor",
+          "problem": "Online learners needed guidance to graduate to standard and with academic integrity.",
+          "solution": "Regular consultations, discussions, and code reviews.",
+          "process": "Mentored Data Science, Machine Learning, and Front-End paths and assessed capstone projects.",
+          "result": "Learners were guided through to completion of every class in their path."
+        },
+        {
+          "cat": "she",
+          "title": "Pre-Shift Briefings & Zero Accident",
+          "problem": "Mine sites are high-risk; crews need consistent safety reminders every shift.",
+          "solution": "Daily pre-shift briefings combining production targets and OHS.",
+          "process": "Covered targets, ground conditions, and OHS SOP reminders before every shift.",
+          "result": "Crew safety discipline was maintained toward a zero accident target."
+        },
+        {
+          "cat": "she",
+          "title": "Equipment, PPE Inspection & Hazard Identification",
+          "problem": "Equipment and people must work in safe conditions.",
+          "solution": "Routine inspections applying POP and General OHS Expert competencies.",
+          "process": "Inspected equipment and PPE, identified site hazards, and followed up findings.",
+          "result": "Hazards are controlled before they become incidents."
+        }
+      ],
+      "soon": {
+        "badge": "Coming soon",
+        "title": "Operator Roster System (Google Apps Script)",
+        "text": "A case study of an operator roster and scheduling system will be added.",
+        "cat": "apps"
+      },
+      "insKicker": "Insights",
+      "insTitle": "Notes from the field",
+      "insIntro": "Short notes on safety, coal mining productivity, equipment management, and manpower.",
+      "insBadge": "Coming soon",
+      "insights": [],
+      "contact": {
+        "kicker": "Contact",
+        "title": "Let's work together",
+        "text": "Open to Production Officer, Manpower, or Equipment System roles anywhere in Indonesia, and to collaboration on mining operations and data solutions.",
+        "formTitle": "Collaboration form",
+        "name": "Name",
+        "company": "Company / organization",
+        "purpose": "Purpose",
+        "purposes": [
+          "Recruitment / job offer",
+          "Collaboration / project",
+          "Other"
+        ],
+        "message": "Message",
+        "sendWa": "Send via WhatsApp",
+        "sendMail": "Send via Email",
+        "formNote": "Your message is sent through your own WhatsApp or email app. This website stores no data.",
+        "mailSubject": "Opportunity from your portfolio",
+        "greeting": "Hello Mr. Ahmad,"
+      },
+      "footerNote": "Professional portfolio",
+      "backTop": "Back to top",
+      "validLabel": "Valid",
+      "art": {
+        "base": "en/insights",
+        "read": "min read",
+        "more": "Read article",
+        "back": "Back to Insights",
+        "by": "Written by",
+        "other": "More articles",
+        "cta": "Looking for a Production Officer who understands manpower and equipment systems?",
+        "ctaBtn": "Contact Me",
+        "months": [
+          "January",
+          "February",
+          "March",
+          "April",
+          "May",
+          "June",
+          "July",
+          "August",
+          "September",
+          "October",
+          "November",
+          "December"
+        ]
+      }
+    }
+  }
+}

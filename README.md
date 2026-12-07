@@ -1,0 +1,30 @@
+# Portofolio Ahmad Sholihin
+
+Website portofolio pribadi dua bahasa (Indonesia & Inggris) untuk posisi Foreman Equipment & Manpower System.
+
+- Live: https://asholihin1705.github.io/portofolio-persona-branding/
+- Tanpa framework dan tanpa dependensi: cukup Node.js 18+.
+
+## Cara mengubah konten
+Semua teks ada di `content/site.json` (bagian `id` dan `en`).
+- Menambah proyek: tambahkan satu objek di `lang.id.projects` **dan** `lang.en.projects` dengan `cat` salah satu dari `mining`, `excel`, `apps`, `she`.
+- Mengganti foto: timpa `static/assets/img/hero.jpg/.webp` dan `about.jpg/.webp`.
+- Mengganti CV: timpa `static/files/cv-ahmad-sholihin.pdf`.
+
+## Menjalankan di komputer
+```
+node build.mjs
+cd dist && python3 -m http.server 8000   # buka http://localhost:8000
+```
+
+## Deploy
+Setiap push ke branch `main` otomatis dibangun dan dipublikasikan ke GitHub Pages lewat `.github/workflows/deploy.yml`.
+Satu kali di awal: buka **Settings › Pages** lalu pilih **Source: GitHub Actions**.
+
+## Struktur
+```
+content/site.json     ← semua teks & data (ID/EN)
+src/template.mjs      ← template HTML
+static/               ← CSS, JS, gambar, CV
+build.mjs             ← menghasilkan dist/ (index.html, en/index.html, sitemap.xml, robots.txt)
+```
