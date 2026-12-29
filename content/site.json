@@ -367,8 +367,9 @@
         {
           "cat": "apps she",
           "title": "Dashboard P2H: Pemantauan Operator & Kerusakan Unit",
-          "problem": "Pemeriksaan harian sebelum unit beroperasi (P2H) perlu terpantau agar operator dan kerusakan unit tidak luput dari perhatian.",
-          "solution": "Dashboard web berbasis Google Apps Script untuk memantau operator dan kerusakan unit dari P2H."
+          "problem": "Pengisian P2H (pemeriksaan harian sebelum unit beroperasi) dan catatan kerusakan unit perlu dipantau setiap hari agar cepat ditindaklanjuti.",
+          "solution": "Dashboard web berbasis Google Apps Script yang membandingkan P2H online dan manual, menampilkan tren harian, serta merangkum 20 item cek dan catatan kerusakan per unit.",
+          "process": "Data P2H dicocokkan dengan roster sehingga daftar tindak lanjut hanya memuat operator yang terjadwal kerja. Dashboard juga mengelompokkan kendala pengisian dan membandingkan pengisian sebelum dan sesudah coaching."
         },
         {
           "cat": "apps mining",
@@ -824,8 +825,9 @@
         {
           "cat": "apps she",
           "title": "P2H Dashboard: Operator & Unit Damage Monitoring",
-          "problem": "Daily pre-operation equipment checks (P2H) need to be monitored so that operators and unit damage do not go unnoticed.",
-          "solution": "A Google Apps Script web dashboard for monitoring operators and unit damage from P2H checks."
+          "problem": "Completion of P2H (daily pre-operation equipment checks) and unit damage notes need daily monitoring so they can be followed up quickly.",
+          "solution": "A Google Apps Script web dashboard that compares online and manual P2H submissions, shows daily trends, and summarizes 20 check items and damage notes per unit.",
+          "process": "P2H data is matched against the roster so the follow-up list only includes operators scheduled to work. The dashboard also groups submission obstacles and compares submissions before and after coaching."
         },
         {
           "cat": "apps mining",
