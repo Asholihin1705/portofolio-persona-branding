@@ -365,6 +365,13 @@
       },
       "projects": [
         {
+          "cat": "apps she",
+          "title": "Dashboard P2H: Pemantauan Operator & Kerusakan Unit",
+          "problem": "Pengisian P2H (pemeriksaan harian sebelum unit beroperasi) dan catatan kerusakan unit perlu dipantau setiap hari agar cepat ditindaklanjuti.",
+          "solution": "Dashboard web berbasis Google Apps Script yang membandingkan P2H online dan manual, menampilkan tren harian, serta merangkum 20 item cek dan catatan kerusakan per unit.",
+          "process": "Data P2H dicocokkan dengan roster sehingga daftar tindak lanjut hanya memuat operator yang terjadwal kerja. Dashboard juga mengelompokkan kendala pengisian dan membandingkan pengisian sebelum dan sesudah coaching."
+        },
+        {
           "cat": "mining",
           "title": "Pengawasan Armada HD785 & CAT 777",
           "problem": "Target produksi harian bergantung pada ketersediaan armada dump truck; kerusakan yang terlambat diketahui membuat unit berhenti lama dan biaya perbaikan tinggi.",
@@ -815,6 +822,13 @@
         "open": "View case study"
       },
       "projects": [
+        {
+          "cat": "apps she",
+          "title": "P2H Dashboard: Operator & Unit Damage Monitoring",
+          "problem": "Completion of P2H (daily pre-operation equipment checks) and unit damage notes need daily monitoring so they can be followed up quickly.",
+          "solution": "A Google Apps Script web dashboard that compares online and manual P2H submissions, shows daily trends, and summarizes 20 check items and damage notes per unit.",
+          "process": "P2H data is matched against the roster so the follow-up list only includes operators scheduled to work. The dashboard also groups submission obstacles and compares submissions before and after coaching."
+        },
         {
           "cat": "mining",
           "title": "HD785 & CAT 777 Fleet Supervision",

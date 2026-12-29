@@ -227,15 +227,13 @@ export function render(site, lang, root, articles = []) {
     </div>
     <div class="projects">
       ${t.projects.map(p => `<article class="project reveal" data-cat="${p.cat}">
-        <span class="tag tag-${p.cat}">${esc(site.categories[p.cat][lang])}</span>
+        <div class="tags">${p.cat.split(' ').map(c => `<span class="tag tag-${c}">${esc(site.categories[c][lang])}</span>`).join('')}</div>
         <h3>${esc(p.title)}</h3>
         <p class="problem"><b>${esc(t.labels.problem)}.</b> ${esc(p.problem)}</p>
         <details>
           <summary>${esc(t.labels.open)}</summary>
           <ol class="steps">
-            <li><b>${esc(t.labels.solution)}</b>${esc(p.solution)}</li>
-            <li><b>${esc(t.labels.process)}</b>${esc(p.process)}</li>
-            <li><b>${esc(t.labels.result)}</b>${esc(p.result)}</li>
+            ${['solution', 'process', 'result'].filter(k => p[k]).map(k => `<li><b>${esc(t.labels[k])}</b>${esc(p[k])}</li>`).join('\n            ')}
           </ol>
         </details>
       </article>`).join('\n      ')}

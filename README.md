@@ -7,7 +7,7 @@ Website portofolio pribadi dua bahasa (Indonesia & Inggris) untuk posisi Foreman
 
 ## Cara mengubah konten
 Semua teks ada di `content/site.json` (bagian `id` dan `en`).
-- Menambah proyek: tambahkan satu objek di `lang.id.projects` **dan** `lang.en.projects` dengan `cat` salah satu dari `mining`, `excel`, `apps`, `she`.
+- Menambah proyek: tambahkan satu objek di `lang.id.projects` **dan** `lang.en.projects` dengan `cat` berisi satu atau lebih dari `mining`, `excel`, `apps`, `she` (pisahkan dengan spasi). `process` dan `result` boleh dikosongkan.
 - Mengganti foto: timpa `static/assets/img/hero.jpg/.webp` dan `about.jpg/.webp`.
 - Mengganti CV: timpa `static/files/cv-ahmad-sholihin.pdf`.
 

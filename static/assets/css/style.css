@@ -187,6 +187,7 @@ nav{margin-left:auto}
 .project h3{color:var(--night)}
 .problem{font-size:.95rem;color:var(--muted)}
 .problem b{color:var(--night)}
+.tags{display:flex;flex-wrap:wrap;gap:0 6px}
 .tag{align-self:flex-start;font-size:.72rem;font-weight:800;border-radius:6px;padding:3px 9px;margin-bottom:14px}
 .tag-mining{background:#fff1c2;color:#6b4f00}
 .tag-excel{background:#d9f2e3;color:#14532d}
