@@ -237,6 +237,11 @@ export function render(site, lang, root, articles = []) {
           </ol>
         </details>
       </article>`).join('\n      ')}
+      <article class="project project-soon reveal" data-cat="${t.soon.cat}">
+        <span class="tag tag-soon">${esc(t.soon.badge)}</span>
+        <h3>${esc(t.soon.title)}</h3>
+        <p>${esc(t.soon.text)}</p>
+      </article>
     </div>
   </div>
 </section>
