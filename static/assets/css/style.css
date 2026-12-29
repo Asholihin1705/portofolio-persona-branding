@@ -187,13 +187,12 @@ nav{margin-left:auto}
 .project h3{color:var(--night)}
 .problem{font-size:.95rem;color:var(--muted)}
 .problem b{color:var(--night)}
+.tags{display:flex;flex-wrap:wrap;gap:0 6px}
 .tag{align-self:flex-start;font-size:.72rem;font-weight:800;border-radius:6px;padding:3px 9px;margin-bottom:14px}
 .tag-mining{background:#fff1c2;color:#6b4f00}
 .tag-excel{background:#d9f2e3;color:#14532d}
 .tag-apps{background:#dfe8ff;color:#1e3a8a}
 .tag-she{background:#ffe0dc;color:#8a1f12}
-.tag-soon{background:var(--night);color:var(--gold)}
-.project-soon{border:2px dashed var(--line);background:var(--tint)}
 details{margin-top:auto}
 summary{cursor:pointer;font-weight:700;color:var(--night);list-style:none;display:inline-flex;align-items:center;gap:6px;min-height:44px}
 summary::-webkit-details-marker{display:none}

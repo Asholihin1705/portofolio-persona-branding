@@ -365,6 +365,18 @@
       },
       "projects": [
         {
+          "cat": "apps she",
+          "title": "Dashboard P2H: Pemantauan Operator & Kerusakan Unit",
+          "problem": "Pemeriksaan harian sebelum unit beroperasi (P2H) perlu terpantau agar operator dan kerusakan unit tidak luput dari perhatian.",
+          "solution": "Dashboard web berbasis Google Apps Script untuk memantau operator dan kerusakan unit dari P2H."
+        },
+        {
+          "cat": "apps mining",
+          "title": "Dashboard Roster ±800 Operator Alat Berat",
+          "problem": "Roster sekitar 800 operator alat berat perlu mudah dipantau di satu tempat.",
+          "solution": "Dashboard roster berbasis web dengan Google Apps Script yang mencakup ±800 operator alat berat."
+        },
+        {
           "cat": "mining",
           "title": "Pengawasan Armada HD785 & CAT 777",
           "problem": "Target produksi harian bergantung pada ketersediaan armada dump truck; kerusakan yang terlambat diketahui membuat unit berhenti lama dan biaya perbaikan tinggi.",
@@ -421,12 +433,6 @@
           "result": "Potensi bahaya dikendalikan sebelum menjadi insiden."
         }
       ],
-      "soon": {
-        "badge": "Segera hadir",
-        "title": "Sistem Roster Operator (Google Apps Script)",
-        "text": "Studi kasus sistem roster dan penjadwalan operator akan ditambahkan.",
-        "cat": "apps"
-      },
       "insKicker": "Insights",
       "insTitle": "Catatan dari lapangan",
       "insIntro": "Catatan singkat tentang keselamatan, produktivitas tambang batubara, pengelolaan alat, dan manpower.",
@@ -816,6 +822,18 @@
       },
       "projects": [
         {
+          "cat": "apps she",
+          "title": "P2H Dashboard: Operator & Unit Damage Monitoring",
+          "problem": "Daily pre-operation equipment checks (P2H) need to be monitored so that operators and unit damage do not go unnoticed.",
+          "solution": "A Google Apps Script web dashboard for monitoring operators and unit damage from P2H checks."
+        },
+        {
+          "cat": "apps mining",
+          "title": "Roster Dashboard for ~800 Heavy Equipment Operators",
+          "problem": "Rosters for around 800 heavy equipment operators need to be easy to monitor in one place.",
+          "solution": "A web-based roster dashboard built on Google Apps Script, covering ~800 heavy equipment operators."
+        },
+        {
           "cat": "mining",
           "title": "HD785 & CAT 777 Fleet Supervision",
           "problem": "Daily production depends on dump truck availability; faults found late mean long downtime and high repair costs.",
@@ -872,12 +890,6 @@
           "result": "Hazards are controlled before they become incidents."
         }
       ],
-      "soon": {
-        "badge": "Coming soon",
-        "title": "Operator Roster System (Google Apps Script)",
-        "text": "A case study of an operator roster and scheduling system will be added.",
-        "cat": "apps"
-      },
       "insKicker": "Insights",
       "insTitle": "Notes from the field",
       "insIntro": "Short notes on safety, coal mining productivity, equipment management, and manpower.",
